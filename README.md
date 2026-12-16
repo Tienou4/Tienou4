@@ -1,41 +1,35 @@
+![INSA Centre Val de Loire, filière STI. J'attaque et je corrige mes propres labs. Alternance cybersécurité, 2 ans, dès septembre 2027.](banniere.png)
+
 # Brayanne Ulrich
 
-Élève-ingénieur en 3e année Sécurité et Technologies Informatiques (STI) à l'INSA Centre Val de Loire, à Bourges.
-Formation labellisée SecNumEdu par l'ANSSI.
+J'ai laissé mon serveur DNS ouvert à un réseau qui n'aurait jamais dû l'interroger. Je l'ai trouvé en relisant ma configuration, puis je l'ai corrigé.
+C'est ma façon d'apprendre la cybersécurité : je construis, j'attaque, je corrige et j'explique.
 
-Je cherche une alternance de 2 ans en cybersécurité à partir de septembre 2027 : IAM, sécurité applicative, pentest, SOC.
+Je suis élève-ingénieur en 3e année à l'INSA Centre Val de Loire (filière STI, labellisée SecNumEdu).
+**Je cherche une alternance de 2 ans dès septembre 2027 en IAM, pentest ou sécurité cloud, partout en France.**
 
-[LinkedIn](https://www.linkedin.com/in/ulrich-tienou)
+[Me contacter sur LinkedIn](https://www.linkedin.com/in/ulrich-tienou)
 
-## Expérience
+## Par où commencer
 
-**Horus-Lab**, Douala. Stage de développement, étés 2025 et 2026.
-J'ai travaillé sur quatre applications SaaS en production (Zayra Agro, Nkap, Drive, School) :
-authentification et RBAC, en-têtes de sécurité HTTP, mode hors ligne chiffré sur Android.
-Détails dans [zayra-contributions](https://github.com/Tienou4/zayra-contributions).
+| Projet | Ce que vous y trouverez |
+|---|---|
+| [keycloak-iam-sso](https://github.com/Tienou4/keycloak-iam-sso) | Un SSO Keycloak 24 sur AWS : OpenID Connect pour n8n et Portainer, 4 rôles, MFA pour les administrateurs, suivi des connexions dans ELK |
+| [cybersecurity-labs](https://github.com/Tienou4/cybersecurity-labs) | Mes labs Proxmox : OPNsense, DHCP, DNS, pare-feu, attaques sur réseau local isolé (comptes rendus à venir) |
+| [insa-cvl-sti](https://github.com/Tienou4/insa-cvl-sti) | Mes travaux à l'INSA : programmation système et réseau en C, assembleur x86, Python, administration réseau |
+| [mini-glibc](https://github.com/Tienou4/mini-glibc) | Une petite bibliothèque C réécrite avec les seuls appels système, dont calloc et free |
+| [zayra-contributions](https://github.com/Tienou4/zayra-contributions) | Mon rôle sur 4 applications en production pendant 2 stages chez Horus Lab, à Douala : authentification, rôles, en-têtes de sécurité, stockage hors ligne chiffré |
 
-**Alpha Genius Academy**, Douala. Cofondateur, cours de maths, physique et informatique (2023-2026).
+À voir aussi : [c-data-structures](https://github.com/Tienou4/c-data-structures), [ccna-labs](https://github.com/Tienou4/ccna-labs), [Smart-inventory-management](https://github.com/Tienou4/Smart-inventory-management).
 
-## Projets
-
-- [keycloak-iam-sso](https://github.com/Tienou4/keycloak-iam-sso) : SSO Keycloak sur AWS. OIDC pour n8n et Portainer, RBAC, MFA TOTP, HTTPS avec Nginx et Let's Encrypt, audit des connexions dans ELK.
-- [cybersecurity-labs](https://github.com/Tienou4/cybersecurity-labs) : labs sur Proxmox VE (OPNsense, DHCP, DNS, NAT, pare-feu), attaques sur réseau local, write-ups TryHackMe.
-- [ccna-labs](https://github.com/Tienou4/ccna-labs) : labs Packet Tracer et notes pour le CCNA 200-301.
-- [Mes-Projets](https://github.com/INSA-Centre-Val-de-Loire-STI-3A/Mes-Projets) : travaux de cours à l'INSA. Programmation système et réseau en C (sockets, NTP, serveur de chat IRC), assembleur x86, Python, administration réseau.
-- [c-data-structures](https://github.com/Tienou4/c-data-structures) : tableaux dynamiques, listes, piles, files, arbres et tables de hachage en C.
-- [Smart-inventory-management](https://github.com/Tienou4/Smart-inventory-management) : gestion de stock avec comptes et rôles (Next.js, Prisma, NextAuth).
-
-Projets web plus anciens : [Gestion-de-stage-mairie](https://github.com/Tienou4/Gestion-de-stage-mairie), [jaguarJob](https://github.com/Tienou4/jaguarJob), [site_culturel](https://github.com/Tienou4/site_culturel).
-
-## Formation
+## Parcours
 
 - INSA Centre Val de Loire, cycle ingénieur STI, depuis 2026
 - IUC Douala, prépa intégrée 3IL, 2024-2026
 - IUES/INSAM Douala, génie logiciel, 2023-2024
+- Cofondateur d'Alpha Genius Academy, centre de soutien scolaire à Douala, où j'ai enseigné pendant 3 ans
 
 ## Outils
 
-Linux, Proxmox VE, OPNsense, Wireshark, Kali, Keycloak, Docker, AWS EC2, ELK, Nginx, Git.
-Langages : C, Python, Java, TypeScript (React, Next.js).
-
-Français langue maternelle, anglais opérationnel.
+Keycloak, AWS, Docker, ELK, Nginx, Linux, Proxmox, OPNsense, Wireshark, Kali, Burp Suite, Git.
+C, Python, Java, TypeScript (React, Next.js).
