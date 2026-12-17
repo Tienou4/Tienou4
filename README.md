@@ -15,12 +15,12 @@ Je suis élève-ingénieur en 3e année à l'INSA Centre Val de Loire (filière 
 | Projet | Ce que vous y trouverez |
 |---|---|
 | [keycloak-iam-sso](https://github.com/Tienou4/keycloak-iam-sso) | Un SSO Keycloak 24 sur AWS : OpenID Connect pour n8n et Portainer, 4 rôles, MFA pour les administrateurs, suivi des connexions dans ELK |
-| [cybersecurity-labs](https://github.com/Tienou4/cybersecurity-labs) | Mes labs Proxmox : OPNsense, DHCP, DNS, pare-feu, attaques sur réseau local isolé (comptes rendus à venir) |
+| [Réseau de conteneurs Proxmox](https://github.com/Tienou4/insa-cvl-sti/tree/main/reseaux/tp/tp01-proxmox-note) | Routage, NAT, DHCP et DNS derrière un OPNsense : les configurations de chaque machine et les scripts de test (rapport en cours) |
 | [insa-cvl-sti](https://github.com/Tienou4/insa-cvl-sti) | Mes travaux à l'INSA : programmation système et réseau en C, assembleur x86, Python, administration réseau |
 | [mini-glibc](https://github.com/Tienou4/mini-glibc) | Une petite bibliothèque C réécrite avec les seuls appels système, dont calloc et free |
 | [zayra-contributions](https://github.com/Tienou4/zayra-contributions) | Mon rôle sur 4 applications en production pendant 2 stages chez Horus Lab, à Douala : authentification, rôles, en-têtes de sécurité, stockage hors ligne chiffré |
 
-À voir aussi : [c-data-structures](https://github.com/Tienou4/c-data-structures), [ccna-labs](https://github.com/Tienou4/ccna-labs), [Smart-inventory-management](https://github.com/Tienou4/Smart-inventory-management).
+À voir aussi : [c-data-structures](https://github.com/Tienou4/c-data-structures), [Smart-inventory-management](https://github.com/Tienou4/Smart-inventory-management).
 
 ## Parcours
 
