@@ -14,7 +14,7 @@ Je suis élève-ingénieur en 3e année à l'INSA Centre Val de Loire (filière 
 
 | Projet | Ce que vous y trouverez |
 |---|---|
-| [keycloak-iam-sso](https://github.com/Tienou4/keycloak-iam-sso) | Un SSO Keycloak 24 sur AWS : OpenID Connect pour n8n et Portainer, 4 rôles, MFA pour les administrateurs, suivi des connexions dans ELK |
+| [keycloak-iam-sso](https://github.com/Tienou4/keycloak-iam-sso) | Un serveur Keycloak 24 sur AWS : connexion OpenID Connect à Portainer, test par jeton avec n8n, 4 rôles, code TOTP pour le compte administrateur, journaux dans ELK |
 | [Réseau de conteneurs Proxmox](https://github.com/Tienou4/insa-cvl-sti/tree/main/reseaux/tp/tp01-proxmox-note) | Routage, NAT, DHCP et DNS derrière un OPNsense : les configurations de chaque machine et les scripts de test (rapport en cours) |
 | [insa-cvl-sti](https://github.com/Tienou4/insa-cvl-sti) | Mes travaux à l'INSA : programmation système et réseau en C, assembleur x86, Python, administration réseau |
 | [mini-glibc](https://github.com/Tienou4/mini-glibc) | Une petite bibliothèque C réécrite avec les seuls appels système, dont calloc et free |
